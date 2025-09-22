@@ -1,0 +1,95 @@
+.dark-theme {
+    /* Variables de color */
+    --color-background: #121212;
+    --color-background-secondary: #1e1e1e;
+    --color-background-tertiary: #242424;
+
+    --color-text-primary: #ffffff;
+    --color-text-secondary: #b3b3b3;
+    --color-text-muted: #808080;
+
+    --color-border: #333333;
+
+    --color-error: #ff5555;
+    --color-success: #4caf50;
+    --color-warning: #ff9800;
+
+    --color-link: #bb86fc;
+    --color-link-hover: #d4a3ff;
+
+    --color-button-background: #333333;
+    --color-button-hover: #444444;
+    --color-button-text: #ffffff;
+    --color-button-border: #555555;
+}
+
+/* Aplicar estilos usando las variables */
+.dark-theme body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark-theme a {
+    color: var(--color-link);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.dark-theme a:hover,
+.dark-theme a:focus {
+    color: var(--color-link-hover);
+    text-decoration: underline;
+}
+
+.dark-theme .button,
+.dark-theme button {
+    background-color: var(--color-button-background);
+    color: var(--color-button-text);
+    border: 1px solid var(--color-button-border);
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.dark-theme .button:hover,
+.dark-theme button:hover {
+    background-color: var(--color-button-hover);
+    transform: translateY(-2px);
+}
+
+.dark-theme .button:focus,
+.dark-theme button:focus {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+}
+
+/* Estilo sugerido para tarjetas o contenedores */
+.dark-theme .card {
+    background-color: var(--color-background-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 1rem 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dark-theme .card:hover {
+    background-color: var(--color-background-tertiary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Separadores */
+.dark-theme hr {
+    border-color: var(--color-border);
+}
+
+/* Elementos ocultos al imprimir */
+@media print {
+    .no-print {
+        display: none;
+    }
+}

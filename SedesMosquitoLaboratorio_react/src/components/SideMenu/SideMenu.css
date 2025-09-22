@@ -1,0 +1,94 @@
+.side-menu {
+    width: 66px;
+    height: 100vh;
+    background: linear-gradient(to bottom, 
+        #0044ff,   /* Azul oscuro */
+        #38bdf8,   /* Celeste */
+        #22c55e    /* Verde */
+    );
+    transition: width 0.3s ease;
+    position: fixed;
+    z-index: 10;
+    color: white;
+    overflow-y: auto;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.2);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+
+/* Ancho al expandirse */
+.side-menu.expanded {
+    width: 260px;
+}
+
+/* Scrollbar más estilizado */
+.side-menu::-webkit-scrollbar {
+    width: 6px;
+}
+
+.side-menu::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+.side-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* Ítems del menú */
+.side-menu .menu-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border-radius: 8px;
+    margin: 4px 8px;
+}
+
+.side-menu .menu-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.submenu {
+    overflow: hidden;
+    max-height: 0;
+    transition: max-height 0.3s ease-in-out;
+}
+
+.submenu.max-h-40 {
+    max-height: 40rem;
+}
+
+.submenu-icons {
+    display: none;
+}
+
+.submenu-icons.block {
+    display: block;
+}
+
+/* Bordes de separadores opcionales */
+.border-top-right, .border-top-right-sub, .border-top-right-sub2 {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    margin: 8px auto;
+}
+
+.border-top-right {
+    max-width: 240px;
+}
+.border-top-right-sub {
+    max-width: 215px;
+}
+.border-top-right-sub2 {
+    max-width: 200px;
+}
+
+.degraded-background {
+    background: linear-gradient(to bottom,
+        transparent,
+        rgba(255, 255, 255, 0.1)
+    );
+}

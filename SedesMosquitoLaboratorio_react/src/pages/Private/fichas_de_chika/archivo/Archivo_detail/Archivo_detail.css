@@ -1,0 +1,136 @@
+/* Estilos generales */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Título */
+h1 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+  font-size: 24px;
+}
+
+/* Informe y paginación */
+.report-info {
+  display: flex;
+  justify-content: space-between;
+  color: #7f8c8d;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Barra de búsqueda */
+.search-section {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 25px;
+}
+
+.search-section h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #34495e;
+}
+
+.search-options {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th {
+  background-color: #3498db;
+  color: white;
+  text-align: left;
+  padding: 12px 15px;
+  font-weight: 500;
+  position: sticky;
+  top: 0;
+}
+
+td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Filas alternas */
+tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Hover */
+tr:hover {
+  background-color: #f0f7ff;
+}
+
+/* Columna NIÑO */
+td:first-child {
+  font-weight: bold;
+  color: #2c3e50;
+  text-align: center;
+}
+
+/* Paginación */
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  color: #7f8c8d;
+  font-size: 14px;
+}
+
+/* Botones (si los añades) */
+.button {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.button:hover {
+  background-color: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+  }
+  
+  th, td {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  
+  .search-options {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

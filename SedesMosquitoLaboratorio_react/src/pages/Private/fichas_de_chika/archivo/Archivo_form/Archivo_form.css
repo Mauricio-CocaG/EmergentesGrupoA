@@ -1,0 +1,74 @@
+/* Estilo general para los inputs y textareas */
+input[type="text"],
+input[type="date"],
+textarea {
+  padding: 0.5rem;
+  border: 1px solid #d1d5db; /* border-gray-300 */
+  border-radius: 0.375rem; /* rounded-md */
+  font-size: 0.875rem; /* text-sm */
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Títulos */
+h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937; /* text-gray-900 */
+  text-transform: uppercase;
+}
+
+/* Botones */
+button,
+a.button {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Botón "Aceptar" */
+button[type="submit"] {
+  background-color: blue; 
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: blue; 
+}
+
+/* Botón "Cancelar" */
+a[href*="user/list"] {
+  background-color: white;
+  color: #374151; /* text-gray-700 */
+}
+
+a[href*="user/list"]:hover {
+  background-color: #f9fafb; /* gray-50 */
+}
+
+/* Contenedor de errores */
+.error-container {
+  background-color: #fee2e2; /* red-100 */
+  color: #991b1b; /* red-800 */
+  border: 1px solid #fca5a5; /* red-300 */
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+/* Responsive grid ajustes si se quiere más control */
+@media (min-width: 1024px) {
+  .archivo-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+  }
+}
+
+@media (min-width: 1536px) {
+  .archivo-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
